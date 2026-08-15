@@ -1,0 +1,1 @@
+#type: "Welcome to Git"
